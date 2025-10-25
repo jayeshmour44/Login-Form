@@ -1,0 +1,89 @@
+/* Page.css */
+
+/* Center the form on the page */
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+}
+
+/* Form container */
+.first {
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 400px;
+}
+
+/* Form title */
+.form-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Each form row */
+.login {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+/* Labels */
+.login label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Inputs */
+.login input[type="text"],
+.login input[type="email"],
+.login input[type="password"],
+.login input[type="tel"],
+.login input[type="file"] {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+}
+
+/* Input focus effect */
+.login input:focus {
+    border-color: #007bff;
+    outline: none;
+}
+
+/* Button container */
+.btn {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Submit button */
+.btn button {
+    padding: 10px 25px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Disabled button style */
+.btn button:disabled {
+    background-color: #a0c4ff;
+    cursor: not-allowed;
+}
+
+/* Hover effect for enabled button */
+.btn button:not(:disabled):hover {
+    background-color: #0056b3;
+}
